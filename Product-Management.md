@@ -1,6 +1,44 @@
 Product Strategy
 
-Problem validation • Product management basics • Product proposals • Stakeholder management • Business model canvasses • Requirements gathering • Product KPIs • Competitive analysis • Return on investment • User personas • Active listening • Professional presentations • Product development cycle • Storytelling • Product requirements documents • Total addressable market • Product validation • Minimal viable products • Mixed methods market research • Negotiation
+Problem validation
+
+Product management basics
+
+Product proposals
+
+Stakeholder management
+
+Business model canvasses
+
+Requirements gathering
+
+Product KPIs
+
+Competitive analysis
+
+Return on investment
+
+User personas
+
+Active listening
+
+Professional presentations
+
+Product development cycle
+
+Storytelling
+
+Product requirements documents
+
+Total addressable market
+
+Product validation
+
+Minimal viable products
+
+Mixed methods market research
+
+Negotiation
 
 Product Design
 
