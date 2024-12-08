@@ -1,12 +1,113 @@
-Welcome to the flyer wiki!
+1. Applying Data Science to Product Management
 
-Skills
+• Data Storytelling
 
-Applying Data Science to Product Management
-Data storytelling • Exploratory data analysis • Feedback loops • Data augmentation • Stakeholder identification • Probability distribution • Chart types • Product proposals • Data definition • Product KPIs • Product management basics • Experiment design • Data gathering • Product goals • Database schemas • SQL queries
+• Exploratory Data Analysis
 
-Establishing Data Infrastructure
-Data pipelines • Data pipeline design • Relational data models • Data infrastructure basics • Data consumers • Data warehouse management • Data wrangling fundamentals • Types of data • Event data models • Data producers • Big data storage • Product KPIs • Data privacy regulations • Stream processing • Data use-cases • Data security fundamentals • Data storage • Batch processing
+• Feedback Loops
 
-Leveraging Data in Iterative Product Design
-Product KPIs • Cohort analysis • Multivariate testing • Tableau visualizations • A/B testing • Experiment control • Product feature usage metrics • Experiment design • Data gathering • Quantitative data analysis • Data limitations and biases • Interpreting test results • Qualitative user research • Iterative product design • Acquisition funnels • Qualitative data analysis • Marketing metrics • Rice framework • Feature prioritization • Behavioral market segmentation
+• Data Augmentation
+
+• Stakeholder Identification
+
+• Probability Distribution
+
+• Chart Types
+
+• Product Proposals
+
+• Data Definition
+
+• Product Kpis
+
+• Product Management Basics
+
+• Experiment Design
+
+• Data Gathering
+
+• Product Goals
+
+• Database Schemas
+
+• SQL Queries
+
+2. Establishing Data Infrastructure
+
+• Data Pipelines
+
+• Data Pipeline Design
+
+• Relational Data Models
+
+• Data Infrastructure Basics
+
+• Data Consumers
+
+• Data Warehouse Management
+
+• Data Wrangling Fundamentals
+
+• Types Of Data
+
+• Event Data Models
+
+• Data Producers
+
+• Big Data Storage
+
+• Product KPI(s)
+
+• Data Privacy Regulations
+
+• Stream Processing
+
+• Data Use-Cases
+
+• Data Security Fundamentals
+
+• Data Storage
+
+• Batch Processing
+
+3. Leveraging Data in Iterative Product Design
+
+• Product KPI(s)
+
+• Cohort Analysis
+
+• Multivariate Testing
+
+• Tableau Visualizations
+
+• A/B Testing
+
+• Experiment Control
+
+• Product Feature Usage Metrics
+
+• Experiment Design
+
+• Data Gathering
+
+• Quantitative Data Analysis
+
+• Data Limitations And Biases
+
+• Interpreting Test Results
+
+• Qualitative User Research
+
+• Iterative Product Design
+
+• Acquisition Funnels
+
+• Qualitative Data Analysis
+
+• Marketing Metrics
+
+• Reach, Impact, Confidence, and Effort (RICE) Framework
+
+• Feature Prioritization
+
+• Behavioral Market Segmentation
